@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "title": "Fix critical login bug affecting users",
+    "due_date": "2025-11-27",
+    "estimated_hours": 3,
+    "importance": 9,
+    "dependencies": []
+  },
+  {
+    "id": 2,
+    "title": "Write unit tests for authentication module",
+    "due_date": "2025-11-29",
+    "estimated_hours": 5,
+    "importance": 7,
+    "dependencies": [1]
+  },
+  {
+    "id": 3,
+    "title": "Update project documentation",
+    "due_date": "2025-12-05",
+    "estimated_hours": 2,
+    "importance": 5,
+    "dependencies": []
+  },
+  {
+    "id": 4,
+    "title": "Design new dashboard UI mockups",
+    "due_date": "2025-12-10",
+    "estimated_hours": 8,
+    "importance": 6,
+    "dependencies": []
+  },
+  {
+    "id": 5,
+    "title": "Implement dashboard frontend",
+    "due_date": "2025-12-20",
+    "estimated_hours": 16,
+    "importance": 8,
+    "dependencies": [4]
+  },
+  {
+    "id": 6,
+    "title": "Code review team member's PR",
+    "due_date": "2025-11-26",
+    "estimated_hours": 1,
+    "importance": 7,
+    "dependencies": []
+  },
+  {
+    "id": 7,
+    "title": "Optimize database queries",
+    "due_date": "2025-12-01",
+    "estimated_hours": 4,
+    "importance": 8,
+    "dependencies": []
+  },
+  {
+    "id": 8,
+    "title": "Set up CI/CD pipeline",
+    "due_date": "2025-12-03",
+    "estimated_hours": 6,
+    "importance": 9,
+    "dependencies": [1, 2]
+  },
+  {
+    "id": 9,
+    "title": "Research new frontend framework options",
+    "due_date": "2025-12-15",
+    "estimated_hours": 4,
+    "importance": 4,
+    "dependencies": []
+  },
+  {
+    "id": 10,
+    "title": "Plan Q1 sprint objectives",
+    "due_date": "2025-12-01",
+    "estimated_hours": 2,
+    "importance": 8,
+    "dependencies": []
+  }
+]
+
